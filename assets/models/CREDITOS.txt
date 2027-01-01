@@ -1,0 +1,5 @@
+Skeleton_Warrior, Skeleton_Minion e Skeleton_Blade: KayKit Character Pack: Skeletons 1.0, Kay Lousberg, CC0. https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0
+
+crypt, iron_fence, iron_fence_broken e obelisk: Kenney Graveyard Kit, CC0; versões adaptadas por The Lost Storm, convertidas de meshopt para glTF comum. https://github.com/marginsystems/the-lost-storm/blob/main/ASSETS.md
+
+Animações de locomoção e combate: Universal Animation Library Standard, Quaternius e Gonzalo Furnier, CC0. Adaptadas para o rig dos personagens base; fonte: https://github.com/J-Ponzo/gltf-universal-animation-library (distribuição original: https://quaternius.itch.io/universal-animation-library).
